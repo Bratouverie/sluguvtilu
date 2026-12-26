@@ -14,6 +14,8 @@
 <meta property="og:site_name" content="СлужуВтылу">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/favicon.png">
 <link rel="stylesheet" href="/assets/css/style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://onesnb.ru/"}, {"@type": "ListItem", "position": 2, "name": "Вакансии", "item": "https://onesnb.ru/vakansii/"}, {"@type": "ListItem", "position": 3, "name": "Оператор", "item": "https://onesnb.ru/spetsialnosti/operator/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "JobPosting", "title": "Оператор", "description": "Оператор: служба по контракту в тыловых частях и подразделениях обеспечения.", "employmentType": "FULL_TIME", "datePosted": "2026-12-27", "validThrough": "2027-03-27", "hiringOrganization": {"@type": "Organization", "name": "СлужуВтылу", "sameAs": "https://onesnb.ru"}, "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Ростов-на-Дону", "addressCountry": "RU"}}}</script>
@@ -22,7 +24,7 @@
 <body>
 <header class="hdr">
   <div class="wrap hdr-in">
-    <a class="logo" href="/"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>СлужуВтылу</span></a>
+    <a class="logo" href="/"><img src="/assets/img/logo.jpg" alt="СлужуВтылу" width="36" height="36" class="logo-img"><span>СлужуВтылу</span></a>
     <nav class="nav" id="nav">
       <a href="/vakansii/">Вакансии</a>
       <a href="/kak-postupit/">Как поступить</a>
@@ -31,7 +33,7 @@
       <a href="/blog/">Статьи</a>
       <a href="/kontakty/">Контакты</a>
     </nav>
-    <a class="hdr-phone" href="tel:+78632100000">+7 (863) 210-00-00</a>
+    <button class="hdr-phone" type="button" data-callback>Заказать звонок</button>
     <a class="btn btn-sm" href="#zayavka">Оставить заявку</a>
     <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -81,6 +83,24 @@
 </section>
 
 </main>
+<div class="modal" id="callback" hidden>
+  <div class="modal-in" role="dialog" aria-modal="true" aria-labelledby="callback-title">
+    <button class="modal-x" type="button" aria-label="Закрыть" data-close>&times;</button>
+    <h2 id="callback-title">Заказать обратный звонок</h2>
+    <p class="muted">Оставьте имя и телефон — перезвоним в течение часа в рабочее время. Данные нужны только для звонка.</p>
+    <form id="callback-form" novalidate>
+      <label class="fld">Имя
+        <input name="name" type="text" autocomplete="name" required placeholder="Как к вам обращаться">
+      </label>
+      <label class="fld">Телефон
+        <input name="phone" type="tel" autocomplete="tel" required placeholder="+7 ___ ___-__-__">
+      </label>
+      <label class="check"><input type="checkbox" name="consent" required> <span>Согласен на обработку персональных данных</span></label>
+      <button class="btn" type="submit">Жду звонка</button>
+      <p class="form-note" id="callback-note" role="status"></p>
+    </form>
+  </div>
+</div>
 <footer class="ftr">
   <div class="wrap ftr-in">
     <div>
@@ -106,8 +126,8 @@
     </div>
     <div>
       <p class="ftr-h">Связь</p>
-      <a href="tel:+78632100000">+7 (863) 210-00-00</a>
-      <p class="muted">Перезвон в течение часа в рабочее время</p>
+      <button class="ftr-callback" type="button" data-callback>Заказать обратный звонок</button>
+      <p class="muted">Перезвоним в течение часа в рабочее время</p>
       <a href="/politika/">Политика обработки ПД</a>
       <a href="/soglasie/">Согласие на обработку ПД</a>
     </div>

@@ -99,7 +99,85 @@
         if (note) { note.className = 'form-note ok'; note.textContent = 'Заявка принята. Менеджер перезвонит в течение часа в рабочее время.'; }
         form.reset();
       }).catch(function (err) {
-        if (note) { note.className = 'form-note err'; note.textContent = 'Не удалось отправить: ' + err.message + '. Позвоните по телефону в шапке.'; }
+        if (note) { note.className = 'form-note err'; note.textContent = 'Не удалось отправить: ' + err.message + '. Попробуйте ещё раз.'; }
+      });
+    });
+  }
+
+  /* ОБРАТНЫЙ ЗВОНОК (слово Мастера 27.12.2026): телефона на сайте нет, есть форма.
+     Заявка идёт в BRO-CRM тем же путём, что и основная, но без должности. */
+  var modal = document.getElementById('callback');
+  var cbForm = document.getElementById('callback-form');
+  var cbNote = document.getElementById('callback-note');
+  function openCb() {
+    if (!modal) return;
+    modal.hidden = false;
+    document.body.classList.add('modal-open');
+    var first = modal.querySelector('input[name="name"]');
+    if (first) first.focus();
+  }
+  function closeCb() {
+    if (!modal) return;
+    modal.hidden = true;
+    document.body.classList.remove('modal-open');
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-callback]'), function (btn) {
+    btn.addEventListener('click', openCb);
+  });
+  if (modal) {
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal || (e.target.hasAttribute && e.target.hasAttribute('data-close'))) closeCb();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeCb(); });
+  }
+  if (cbForm) {
+    var cbPhone = cbForm.querySelector('input[name="phone"]');
+    if (cbPhone) {
+      cbPhone.addEventListener('input', function () {
+        var digits = String(cbPhone.value).replace(/\D/g, '').slice(0, 11);
+        var out = '';
+        if (digits.length) out = '+' + digits.slice(0, 1);
+        if (digits.length > 1) out += ' (' + digits.slice(1, 4);
+        if (digits.length >= 4) out += ') ' + digits.slice(4, 7);
+        if (digits.length >= 7) out += '-' + digits.slice(7, 9);
+        if (digits.length >= 9) out += '-' + digits.slice(9, 11);
+        cbPhone.value = out;
+      });
+    }
+    cbForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var d = new FormData(cbForm);
+      var name = String(d.get('name') || '').trim();
+      var tel = String(d.get('phone') || '').replace(/\D/g, '');
+      if (name.length < 2) { cbNote.className = 'form-note err'; cbNote.textContent = 'Укажите имя.'; return; }
+      if (tel.length < 11) { cbNote.className = 'form-note err'; cbNote.textContent = 'Укажите телефон полностью.'; return; }
+      if (!d.get('consent')) { cbNote.className = 'form-note err'; cbNote.textContent = 'Нужно согласие на обработку данных.'; return; }
+      cbNote.className = 'form-note'; cbNote.textContent = 'Отправляем…';
+      fetch('https://bro-crm.ru/api/public/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          full_name: name,
+          phone: String(d.get('phone') || ''),
+          email: null,
+          birth_date: null,
+          position: null,
+          experience: null,
+          comment: ['Заказ обратного звонка', 'Страница: ' + location.pathname, location.search ? 'Метки: ' + location.search.replace(/^\?/, '') : ''].filter(Boolean).join(' | '),
+          max_status: null,
+          source: 'onesnb.ru'
+        })
+      }).then(function (r) {
+        if (!r.ok) throw new Error('код ' + r.status);
+        return r.json().catch(function () { return null; });
+      }).then(function () {
+        cbNote.className = 'form-note ok';
+        cbNote.textContent = 'Заявка принята. Перезвоним в течение часа в рабочее время.';
+        cbForm.reset();
+        setTimeout(closeCb, 4000);
+      }).catch(function (err) {
+        cbNote.className = 'form-note err';
+        cbNote.textContent = 'Не удалось отправить: ' + err.message + '. Попробуйте ещё раз.';
       });
     });
   }

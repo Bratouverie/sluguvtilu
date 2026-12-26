@@ -14,6 +14,8 @@
 <meta property="og:site_name" content="СлужуВтылу">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/favicon.png">
 <link rel="stylesheet" href="/assets/css/style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "СлужуВтылу", "url": "https://onesnb.ru", "taxID": "251133332420", "legalName": "ИП Михляева", "areaServed": "RU"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Кого берут на службу по контракту в тыловые части?", "acceptedAnswer": {"@type": "Answer", "text": "Граждан РФ от 18 до 55 лет, годных по состоянию здоровья, с рабочими специальностями или без опыта службы. Требования уточняются в пункте отбора по выбранной должности."}}, {"@type": "Question", "name": "Правда ли, что выплата 3 000 000 ₽?", "acceptedAnswer": {"@type": "Answer", "text": "Это региональная выплата по направлению оформления. Она не заменяет денежное довольствие по контракту. Точный порядок и сроки выплаты объясняет менеджер и пункт отбора."}}, {"@type": "Question", "name": "Куда именно отправят служить?", "acceptedAnswer": {"@type": "Answer", "text": "Направление службы (Мариуполь, Таганрог, Крым) определяется при оформлении и согласовании. Конкретную часть и город мы не обещаем: это решает пункт отбора."}}, {"@type": "Question", "name": "Сколько ждать звонка?", "acceptedAnswer": {"@type": "Answer", "text": "Менеджер перезванивает в течение часа в рабочее время. Если заявка оставлена ночью, звонок будет утром."}}, {"@type": "Question", "name": "Какие документы нужны?", "acceptedAnswer": {"@type": "Answer", "text": "Паспорт, ИНН, СНИЛС, документы об образовании и специальности, военный билет при наличии. Полный список выдаётся в пункте отбора."}}]}</script>
@@ -21,7 +23,7 @@
 <body>
 <header class="hdr">
   <div class="wrap hdr-in">
-    <a class="logo" href="/"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>СлужуВтылу</span></a>
+    <a class="logo" href="/"><img src="/assets/img/logo.jpg" alt="СлужуВтылу" width="36" height="36" class="logo-img"><span>СлужуВтылу</span></a>
     <nav class="nav" id="nav">
       <a href="/vakansii/">Вакансии</a>
       <a href="/kak-postupit/">Как поступить</a>
@@ -30,7 +32,7 @@
       <a href="/blog/">Статьи</a>
       <a href="/kontakty/">Контакты</a>
     </nav>
-    <a class="hdr-phone" href="tel:+78632100000">+7 (863) 210-00-00</a>
+    <button class="hdr-phone" type="button" data-callback>Заказать звонок</button>
     <a class="btn btn-sm" href="#zayavka">Оставить заявку</a>
     <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -80,6 +82,22 @@
   <p class="center"><a class="btn btn-ghost" href="/vakansii/">Все 35 должностей</a></p>
 </div></section>
 <section class="sec"><div class="wrap">
+  <h2>Как выглядит служба в тылу</h2>
+  <p class="sec-lead">Склад, столовая, транспорт, документы, медпункт: работа тыла — это обеспечение и порядок, а не окопы.</p>
+  <div class="gallery">
+    <figure><img src="/assets/img/home-1.jpg" alt="Тыловой склад с аккуратными стеллажами" width="640" height="420" loading="lazy"><figcaption>Склад: приём, хранение, выдача</figcaption></figure>
+    <figure><img src="/assets/img/home-2.jpg" alt="Грузовой автомобиль на загородной трассе" width="640" height="420" loading="lazy"><figcaption>Транспорт: рейсы и доставка</figcaption></figure>
+    <figure><img src="/assets/img/home-3.jpg" alt="Профессиональная кухня столовой" width="640" height="420" loading="lazy"><figcaption>Столовая: повар, пекарь, раздача</figcaption></figure>
+    <figure><img src="/assets/img/home-4.jpg" alt="Рабочее место кладовщика с накладными" width="640" height="420" loading="lazy"><figcaption>Учёт: накладные и порядок</figcaption></figure>
+    <figure><img src="/assets/img/home-5.jpg" alt="Электрощитовая с аккуратными кабелями" width="640" height="420" loading="lazy"><figcaption>Электрика: щиты и сети</figcaption></figure>
+    <figure><img src="/assets/img/home-6.jpg" alt="Документы на светлом столе" width="640" height="420" loading="lazy"><figcaption>Документы: паспорт, анкета, согласие</figcaption></figure>
+    <figure><img src="/assets/img/home-7.jpg" alt="Медицинский кабинет" width="640" height="420" loading="lazy"><figcaption>Медпункт и медкомиссия</figcaption></figure>
+    <figure><img src="/assets/img/home-8.jpg" alt="Светлый зал столовой с накрытыми столами" width="640" height="420" loading="lazy"><figcaption>Быт: жильё и питание</figcaption></figure>
+    <figure><img src="/assets/img/home-9.jpg" alt="Карта России на столе с маршрутами" width="640" height="420" loading="lazy"><figcaption>География: регионы оформления</figcaption></figure>
+    <figure><img src="/assets/img/home-10.jpg" alt="Светлый кабинет пункта отбора" width="640" height="420" loading="lazy"><figcaption>Пункт отбора: консультация и договор</figcaption></figure>
+  </div>
+</div></section>
+<section class="sec sec-alt"><div class="wrap">
   <h2>Как это работает</h2>
   <ol class="steps">
     <li><b>Заявка</b><span>Оставляете имя и телефон, при желании — специальность и направление.</span></li>
@@ -120,6 +138,24 @@
 </section>
 
 </main>
+<div class="modal" id="callback" hidden>
+  <div class="modal-in" role="dialog" aria-modal="true" aria-labelledby="callback-title">
+    <button class="modal-x" type="button" aria-label="Закрыть" data-close>&times;</button>
+    <h2 id="callback-title">Заказать обратный звонок</h2>
+    <p class="muted">Оставьте имя и телефон — перезвоним в течение часа в рабочее время. Данные нужны только для звонка.</p>
+    <form id="callback-form" novalidate>
+      <label class="fld">Имя
+        <input name="name" type="text" autocomplete="name" required placeholder="Как к вам обращаться">
+      </label>
+      <label class="fld">Телефон
+        <input name="phone" type="tel" autocomplete="tel" required placeholder="+7 ___ ___-__-__">
+      </label>
+      <label class="check"><input type="checkbox" name="consent" required> <span>Согласен на обработку персональных данных</span></label>
+      <button class="btn" type="submit">Жду звонка</button>
+      <p class="form-note" id="callback-note" role="status"></p>
+    </form>
+  </div>
+</div>
 <footer class="ftr">
   <div class="wrap ftr-in">
     <div>
@@ -145,8 +181,8 @@
     </div>
     <div>
       <p class="ftr-h">Связь</p>
-      <a href="tel:+78632100000">+7 (863) 210-00-00</a>
-      <p class="muted">Перезвон в течение часа в рабочее время</p>
+      <button class="ftr-callback" type="button" data-callback>Заказать обратный звонок</button>
+      <p class="muted">Перезвоним в течение часа в рабочее время</p>
       <a href="/politika/">Политика обработки ПД</a>
       <a href="/soglasie/">Согласие на обработку ПД</a>
     </div>
