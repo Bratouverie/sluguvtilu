@@ -1,32 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://onesnb.ru/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/vakansii/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/kak-postupit/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/dokumenty/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/faq/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/kontakty/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/politika/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/soglasie/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/blog/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/goroda/rostov/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/goroda/voronezh/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/goroda/moskva/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/goroda/sakhalin/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/napravleniya/mariupol/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/napravleniya/taganrog/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/napravleniya/krym/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/spetsialnosti/povar/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/spetsialnosti/voditel/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/spetsialnosti/elektrik/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/spetsialnosti/mehanik/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/spetsialnosti/kladovshchik/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/spetsialnosti/svarshchik/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/spetsialnosti/pekar/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/spetsialnosti/sanitarnyy-instruktor/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/spetsialnosti/operator/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/spetsialnosti/remontnyy-vzvod/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/blog/kak-oformit-kontrakt/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/blog/vyplaty-po-kontraktu-2026/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://onesnb.ru/blog/dokumenty-dlya-kontrakta/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://onesnb.ru/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://onesnb.ru/blog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/blog/dokumenty-dlya-kontrakta/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/blog/kak-oformit-kontrakt/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/blog/vyplaty-po-kontraktu-2026/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/dokumenty/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/faq/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/goroda/moskva/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/goroda/rostov/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/goroda/sakhalin/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/goroda/voronezh/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/kak-eto-rabotaet/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/kontakty/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/napravleniya/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/napravleniya/krym/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/napravleniya/mariupol/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/napravleniya/moskva/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/napravleniya/rostov/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/napravleniya/sahalin/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/napravleniya/taganrog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/napravleniya/voronezh/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/politika/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/soglasie/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/dispetcher/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/ekspeditor/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/elektrik/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/feldsher/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/gruzchik/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/kladovshchik/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/kochegar/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/kranovshchik/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/malyar/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/medsestra/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/mehanik/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/operator_evm/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/parikmaher/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/pekar/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/portnoy/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/povar/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/slezar/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/stolyar/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/svarshchik/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/svyazist/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/tokar/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/uchetchik/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/voditel/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/specialnosti/zapravshchik/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/vakansii/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://onesnb.ru/zayavka/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
