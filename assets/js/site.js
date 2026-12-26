@@ -83,9 +83,9 @@
         birth_date: null,
         position: String(data.get('specialty') || '') || String(data.get('city') || '') || null,
         experience: null,
-        comment: ['Источник: sluguvtilu.ru', 'Страница: ' + location.pathname, location.search ? 'Метки: ' + location.search.replace(/^\?/, '') : ''].filter(Boolean).join(' | '),
+        comment: ['Источник: onesnb.ru', 'Страница: ' + location.pathname, location.search ? 'Метки: ' + location.search.replace(/^\?/, '') : ''].filter(Boolean).join(' | '),
         max_status: null,
-        source: 'sluguvtilu.ru'
+        source: 'onesnb.ru'
       };
       if (note) { note.className = 'form-note'; note.textContent = 'Отправляем…'; }
       fetch('https://bro-crm.ru/api/public/lead', {
